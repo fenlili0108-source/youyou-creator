@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+.venv/
+.env*
+*.local.*
+private/
+outputs/
+*.png
+*.jpg
+*.jpeg
+*.webp

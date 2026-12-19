@@ -1,0 +1,4 @@
+interface:
+  display_name: "youyou-creator"
+  short_description: "先在 Pinterest 查看海报风格，再设计原创封面，支持人像、产品、纯文字和多画幅"
+  default_prompt: "使用 $youyou-creator 为本期内容制作封面，先找 Pinterest 风格参考，说明如何借鉴，再制作主稿。"
