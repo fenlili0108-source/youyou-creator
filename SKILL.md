@@ -1,6 +1,6 @@
 ---
 name: youyou-creator
-description: "为视频、播客、图文和个人品牌设计封面或缩略图。新设计先在 Pinterest 查找各类海报风格，再制作单张主稿、定向修改或扩展多画幅。适用于有人像、无人物、产品及纯字体封面。Use for poster-inspired cover art and thumbnails, including reference research and aspect-ratio adaptations."
+description: "为视频、播客、图文和个人品牌设计封面或缩略图。新设计先在 Pinterest 查找各类海报风格，再制作单张主稿、定向修改或扩展多画幅。支持收藏穿搭、跨套混搭、记住审美偏好和查询或删除个人记录。适用于有人像、无人物、产品及纯字体封面。Use for poster-inspired cover art and thumbnails, including reference research and aspect-ratio adaptations."
 ---
 
 # 从海报灵感到原创封面
@@ -10,6 +10,10 @@ description: "为视频、播客、图文和个人品牌设计封面或缩略图
 读本次简报、项目材料和已确认版本。用一句话概括观众在缩略图里应该看懂什么。只补问会改变成品且无法推断的信息。用户给定的标题逐字保留。只有主题时可以拟题并标明是建议稿。无字封面不加字。
 
 按用户指定的画幅和数量执行。未指定时，明确横屏视频缩略图用 16:9，播客方图用 1:1，其他先做一张 3:4。多画幅优先做用户指定的主稿，否则从所需比例中选最符合主发布场景的一张。不要为单张横图强加竖稿。
+
+## 私人档案与穿搭
+
+先读 [本地档案操作](references/studio.md)。用户只要求收藏、查看、纠正或删除时，执行对应操作并回报编号，不启动生图。制作封面时用 scripts/studio.py list 读取当前档案，项目明确时加 --project。无记录直接继续。根据本期主题匹配偏好和衣服，允许跨套混搭，使用选中服装原图。无人物任务跳过穿搭。当前要求优先。仅明确要求记住或开启持续记录时写入，单期反馈限定在对应项目。默认不开启长期记录。
 
 ## 新设计先看图
 

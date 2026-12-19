@@ -9,3 +9,7 @@ outputs/
 *.jpg
 *.jpeg
 *.webp
+
+*.sqlite3*
+!assets/gallery.png
+!assets/formats.png
