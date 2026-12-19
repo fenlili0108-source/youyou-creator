@@ -4,23 +4,34 @@
 
 [安装](#安装到-codex) · [试一句](#试一句) · [穿搭与记忆](references/studio.md) · [下载 ZIP](https://github.com/fenlili0108-source/youyou-creator/archive/refs/heads/main.zip)
 
-![六种封面设计，独处练习、留白、未来来信、夜航、城市切片和听见光](assets/gallery.png)
+<p align="center">
+  <img src="assets/upper.png" width="65%" alt="独处练习与留白"><img src="assets/github.jpg" width="32%" alt="11 月 GitHub 必看，白嫖 87 家大模型"><br>
+  <img src="assets/lower.png" width="65%" alt="夜航与城市切片"><img src="assets/harness.jpg" width="32%" alt="为什么外壳比大模型更值钱？">
+</p>
 
-*AI 生成的六款概念设计，人物为虚构。依次尝试了复古人像、建筑留白、玻璃质感、电影光影、纸张拼贴和产品摄影。*
+右侧两张来自创作者的 GitHub 和 Harness 视频项目。左侧四张是 AI 生成的概念封面。
 
-## 一张无人海报，怎么用来设计人物封面？
+## 同一个人出镜，怎么让两期封面各有特点？
 
-**《留白》**　[看展览海报原作](https://www.neugraphic.com/muller-brockmann/images/1953a.jpg) → 上排中图。原作让几个黑色矩形从画面边缘探进来，中央几乎空着。我们把矩形换成展厅的墙与画框，把人物放到墙脚。人物只占很小一块，观众仍能顺着他的目光看到空白。
+**GitHub · 让人物探出窗口**　手臂搭在半透明浏览器窗口上，指尖越过边框，落在标题旁。薄荷绿针织衫和粉色纸面衬出黑底黄字，第一眼就能看到「87 家」。
 
-**《听见光》**　[看音乐会海报原作](https://www.neugraphic.com/muller-brockmann/images/1955a.jpg) → 下排右图。原作用一圈圈断开的黑色圆弧表现节奏。我们把弧线改成有光影的橙色纸层，让耳机头梁接上这段曲线。
+**Harness · 用撕纸讲清层次**　保留薄荷绿针织衫和黄色标题，把背景换成墨绿色纸面。撕开的纸层露出工具、记忆和任务，给标题里的「外壳」一个具体解释。
 
-这次 Pinterest 检索未取得可查看的图片，两张参考均来自 [Neugraphic 海报档案](https://www.neugraphic.com/muller-brockmann/gallery.html)。新任务默认重新检索，你也可以指定参考。
+**《留白》· 从展览海报借空间**　[原作](https://www.neugraphic.com/muller-brockmann/images/1953a.jpg)用几个黑色矩形围出大片空白。上排中图把矩形换成展厅的墙和画框，让观众顺着人物的目光看向空墙。
 
-## 同一个选题，换个画幅怎么排？
+## 同一期 Harness，三个画幅怎么排？
 
-![听见光三种构图，竖版标题在上，横版使用两行或一行标题，耳机移至右侧](assets/formats.png)
+<table>
+<tr>
+<td rowspan="2" width="49%"><img src="assets/harness.jpg" width="100%" alt="3:4 竖版，标题分布在撕纸上下"></td>
+<td width="51%"><img src="assets/standard.jpg" width="100%" alt="4:3 横版，人物靠右，撕纸横贯画面"></td>
+</tr>
+<tr><td><img src="assets/wide.jpg" width="100%" alt="约 16:9 宽屏版，左侧标题集中，示意图下移"></td></tr>
+</table>
 
-竖版把标题放在耳机上方。横版把耳机移到右侧，标题先折成两行，空间更宽时再展开为一行。上图是构图示意，实际交付可指定 3:4、4:3、16:9 或其他比例，逐张核对尺寸。
+左侧竖版把问题拆在撕纸上下。右上横版把人物移到右侧，给左侧文字腾出空间。右下宽屏版把整句问题收在左上方，示意图放到下方，读标题时不用跳过插图。
+
+原稿尺寸分别为 1086 × 1448（3:4）、1448 × 1086（4:3）和 1672 × 941（约 16:9）。这里展示的是压缩预览。
 
 ## 把喜欢的穿搭和审美留到下次
 

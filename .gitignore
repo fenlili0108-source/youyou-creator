@@ -11,5 +11,9 @@ outputs/
 *.webp
 
 *.sqlite3*
-!assets/gallery.png
-!assets/formats.png
+!assets/github.jpg
+!assets/harness.jpg
+!assets/lower.png
+!assets/standard.jpg
+!assets/upper.png
+!assets/wide.jpg
